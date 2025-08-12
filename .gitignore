@@ -1,0 +1,24 @@
+# Compiled binaries
+kvstore
+*.o
+*.out
+
+# Database files (usually you'd want to ignore these)
+database.csv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+
+.claude
